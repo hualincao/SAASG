@@ -123,7 +123,7 @@ python python/03_grid_transfer.py
 
 ---
 
-### 4️⃣ Multi-source Classification (NEW)
+### 4️⃣ Multi-source Classification 
 
 ```bash
 python python/04_classifier.py
